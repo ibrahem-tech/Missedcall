@@ -1,0 +1,27 @@
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+
+# Database
+sqlalchemy==2.0.35
+alembic==1.13.2
+
+# PostgreSQL driver (production)
+psycopg2-binary==2.9.9
+
+# Task queue
+celery[redis]==5.4.0
+redis==5.1.0
+
+# Twilio
+twilio==9.3.0
+
+# OpenAI
+openai==1.51.0
+
+# Settings / env
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# HTTP form parsing (Twilio webhooks send form data)
+python-multipart==0.0.12
